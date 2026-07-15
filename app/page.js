@@ -20,7 +20,7 @@ export default function Home() {
  
   return (
     <div className=" h-full  flex justify-center flex-col md:justify-between md:flex-row  ">
-      <div className="p-4">
+      <div className="px-2 md:p-4">
         {error && <ErrorAlert errorMessage={error} />}
         <div className="w-full flex justify-row ">
           <Contanier text="Total Balance" amount={balance} />
