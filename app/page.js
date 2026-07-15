@@ -19,7 +19,7 @@ export default function Home() {
   const { balance, incomeAmount, monthlyExpenses, percentageSpent } = useFinanceCalculator(financeData);
  
   return (
-    <div className=" h-full  flex justify-between flex-row  ">
+    <div className=" h-full  flex justify-center flex-col md:justify-between md:flex-row  ">
       <div className="p-4">
         {error && <ErrorAlert errorMessage={error} />}
         <div className="w-full flex justify-row ">
@@ -47,20 +47,20 @@ export default function Home() {
         }
       </div>
 
-      <div className="w-full h-full flex-col  flex justify-center items-center">
+      <div className="w-full min-h-screen flex-col  flex justify-center items-center">
         <MonthlySpending
           balance={balance}
           monthlyExpenses={monthlyExpenses}
           percentageSpent={percentageSpent}
         />
-        <div className="flex justify-between">
-          <div className="dark:bg-gray-800 p-4  rounded-xl flex-col flex text-white w-56 h-32 mt-3 bg-black">
+        <div className="flex md:w-1/2 w-full justify-center flex-col md:flex-row md:justify-between">
+          <div className="dark:bg-gray-800 p-4  rounded-xl flex-col flex text-white w-full  md:w-56 h-32 mt-3 bg-black">
             Remaninig Budget:
             <div className="text-2xl font-bold">${balance}</div>
           </div>
           <TopCategory expenses={financeData?.expenses?.slice(-5)} />
         </div>
-        <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex text-white w-1/2 h-32 mt-3 bg-black">
+        <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex text-white w-full md:w-1/2 h-32 mt-3 bg-black">
           Quick Actions
           <AddExpensesBtn setOpen={setOpen} />
           <AddIncomesBtn setIsOpen={setIsOpen} />

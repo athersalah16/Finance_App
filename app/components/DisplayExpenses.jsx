@@ -6,7 +6,7 @@ function DisplayExpenses({ expenses }) {
       {expenses?.map((expense) => (
         <div
           key={expense?.id}
-          className=" cursor-pointer hover:-translate-y-2 duration-500 m-1.5 w-96 rounded-xl h-16 p-2.5 text-white  dark:bg-gray-800 bg-black"
+          className=" cursor-pointer hover:-translate-y-2 duration-500 m-1.5 w-full md:w-96 rounded-xl h-16 p-2.5 text-white  dark:bg-gray-800 bg-black"
         >
           <div className="flex justify-between ">
             <h1 className="font-bold text-xl">{expense?.category}</h1>

@@ -5,7 +5,7 @@ function ThisMonthExpenses() {
   const { financeData } = useFinance();
   const { averageDailyExpense } = useFinanceCalculator(financeData);
   return (
-    <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex ml-4 text-white w-62 h-34 mt-3 bg-black">
+    <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex md:ml-4 text-white w-full md:w-62 h-34 mt-3 bg-black">
       This Month:
       <div className="text-xl font-semibold pt-0.5">
         <p> Total: ${financeData?.totalExpenses}</p>

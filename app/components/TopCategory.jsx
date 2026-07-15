@@ -6,7 +6,7 @@ function TopCategory({ expenses }) {
   );
 
   return (
-    <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex ml-4 text-white w-56 h-32 mt-3 bg-black">
+    <div className="dark:bg-gray-800 p-4 rounded-xl flex-col flex md:ml-4 text-white w-full md:w-56 h-32 mt-3 bg-black">
       Top Category:
       <div className="text-2xl font-bold">
         {/* Replace with dynamic category data */}

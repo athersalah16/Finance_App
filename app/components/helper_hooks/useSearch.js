@@ -11,7 +11,7 @@ function useSearch(searchTerm) {
       return financeData?.expenses?.filter(
         (expense) =>
           expense.category.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          Number(expense.amount) == Number(searchTerm),
+          Number(expense.amount) === Number(searchTerm),
       );
     };
     const searchResults = search();
